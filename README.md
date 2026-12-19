@@ -3,9 +3,11 @@
 I'm a data analyst in Alexandria, Egypt. Reporting and BI mostly: Power BI and DAX, SQL on PostgreSQL, Excel and Power Query, and Python when the job needs it. Five years of MIS and reporting in a BPO operation, now Senior Data Analyst and acting MIS Supervisor.
 ## Featured portfolio
 
-Three end-to-end Power BI projects - Olist e-commerce, Rossmann store controlling and contact-centre adherence - each with prepared data, a DAX model, SQL reconciliation against PostgreSQL and recorded validation evidence. [See the portfolio](https://github.com/AhmedSaeedSaber/power-bi-portfolio).
+Four projects live in [power-bi-portfolio](https://github.com/AhmedSaeedSaber/power-bi-portfolio): Olist e-commerce, Rossmann store controlling, contact-centre adherence, and an air-quality pipeline.
 
-These are things I built on my own time, on public data, to work on the parts my day job does not always reach.
+The first three are Power BI reports. Prepared data, a DAX model, SQL that loads and reconciles against PostgreSQL, and the validation evidence kept in the repo. The fourth is a scheduled pipeline instead: a public API into DuckDB, dbt models with tests, and a report generated from the models.
+
+All four are my own time and public data. Mostly I built them to work on the parts the day job does not reach.
 
 - [nyc-yellow-taxi-sql-analysis](https://github.com/AhmedSaeedSaber/nyc-yellow-taxi-sql-analysis) - 11.2m NYC taxi trips in SQL, eight queries from joins to gaps and islands, plus an audit of what is wrong with the raw file. DuckDB.
 - [online-retail-cleaning-pipeline](https://github.com/AhmedSaeedSaber/online-retail-cleaning-pipeline) - 1.07m messy invoice lines into a checked SQLite star schema, one named rule per defect and a log of every rejected row.
