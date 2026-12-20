@@ -1,6 +1,9 @@
 # Ahmed Saber
 
-I'm a data analyst in Alexandria, Egypt. Reporting and BI mostly: Power BI and DAX, SQL on PostgreSQL, Excel and Power Query, and Python when the job needs it. Five years of MIS and reporting in a BPO operation, now Senior Data Analyst and acting MIS Supervisor.
+I'm a data analyst in Alexandria, Egypt. Reporting and BI mostly: Power BI and DAX, SQL on PostgreSQL, Excel and Power Query, and Python when the job needs it. More than four years of MIS and reporting in a BPO operation, now Senior Data Analyst and acting MIS Supervisor.
+
+Portfolio page: [ahmedsaeedsaber.github.io](https://ahmedsaeedsaber.github.io/), the projects and the numbers behind them in one place.
+
 ## Featured portfolio
 
 Four projects live in [power-bi-portfolio](https://github.com/AhmedSaeedSaber/power-bi-portfolio): Olist e-commerce, Rossmann store controlling, contact-centre adherence, and an air-quality pipeline.
